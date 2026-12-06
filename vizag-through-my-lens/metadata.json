@@ -1,0 +1,8 @@
+{
+  "name": "Vizag Through My Lens",
+  "description": "A personal digital travel journal and photography showcase celebrating Visakhapatnam—its beaches, cinema culture, hidden corners, and everyday city stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
